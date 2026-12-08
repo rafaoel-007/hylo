@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HYLO — Política de Privacidade</title>
+<meta name="claude:search" content="Política de privacidade do app HYLO, um app de aprender programação no estilo de lições curtas. Explica que o progresso fica salvo só no aparelho, sem contas, anúncios ou rastreamento, e como apagar os dados. Página de texto com faixa magenta no topo, no formato de um termo de privacidade para lojas de apps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap">
+<style>
+/* VOICE: calma, clara, sem juridiquês — uma política que se lê em dois minutos
+   IDEA: o cartão de regras impresso que vem dentro da caixa de um jogo
+   PICTURE: faixa magenta da marca com o resumo em três selos
+   COLOUR and TYPE: magenta #E50799 dominante, branco, verde neon #00FF22 só como acento; Nunito
+   LAYOUT: faixa cheia no topo, depois uma coluna de texto com links de seção */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a0712);--ink:light-dark(#2a0a1d,#f7e9f1);--muted:light-dark(#6d4a5e,#c9a9bb);--line:light-dark(#f3d3e6,#4a1a35);--mag:#E50799;--deep:#8A0459;--neon:#00FF22;--soft:light-dark(#fdeaf5,#2c0b1e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.hero{background:var(--mag);color:#fff;border-bottom:8px solid var(--deep)}
+.wrap{max-width:760px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:22px;letter-spacing:.04em}
+.brand svg{flex:none}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:18px 0 10px;font-weight:900;text-wrap:balance}
+.hero p{margin:0;font-size:18px;max-width:60ch}
+.seals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.seal{background:#fff;color:var(--deep);border-radius:18px;padding:14px 16px;box-shadow:0 5px 0 var(--deep);font-weight:700;font-size:15px;line-height:1.35}
+.seal b{display:block;font-size:18px;font-weight:900;color:var(--mag)}
+nav{display:flex;gap:8px;overflow-x:auto;padding:14px max(5vw,16px);border-bottom:1px solid var(--line)}
+nav a{flex:none;color:var(--deep);background:var(--soft);text-decoration:none;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;min-height:36px}
+:root[data-theme=dark] nav a{color:#ffd1ea}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) nav a{color:#ffd1ea}}
+nav a:focus-visible,a:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+h2{font-size:24px;line-height:1.2;margin:40px 0 8px;font-weight:900}
+h2:first-child{margin-top:0}
+ul{padding-left:1.2em;margin:8px 0}
+li{margin:4px 0}
+.note{background:var(--soft);border-radius:16px;padding:16px 18px;margin:16px 0}
+.muted{color:var(--muted);font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px}
+@media(max-width:600px){.seals{grid-template-columns:1fr}body{font-size:16px}}
+</style>
+</head>
+<body>
+<header class="hero band">
+  <div class="wrap">
+    <div class="brand">
+      <svg width="34" height="38" viewBox="0 0 34 38" aria-hidden="true"><path d="M17 6c8 0 14 7 14 16s-6 14-14 14S3 31 3 22 9 6 17 6z" fill="none" stroke="#00FF22" stroke-width="3"/><path d="M17 6 12 1M17 6l5-5M11 17l3 3M20 15l3 3M13 26l3 3M22 24l3 3" stroke="#00FF22" stroke-width="3" stroke-linecap="round"/></svg>
+      HYLO
+    </div>
+    <h1>Política de Privacidade</h1>
+    <p>Em resumo: o HYLO não coleta seus dados. Tudo o que você faz no app fica guardado só no seu aparelho.</p>
+    <div class="seals">
+      <div class="seal"><b>Sem cadastro</b>Não pedimos e-mail, senha ou login.</div>
+      <div class="seal"><b>Sem rastreamento</b>Sem anúncios, sem analytics, sem cookies.</div>
+      <div class="seal"><b>Fica com você</b>Os dados não saem do seu aparelho.</div>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Seções">
+  <a href="#guardado">O que o app guarda</a>
+  <a href="#uso">Para que</a>
+  <a href="#compartilhamento">Compartilhamento</a>
+  <a href="#permissoes">Permissões</a>
+  <a href="#idade">Menores de idade</a>
+  <a href="#direitos">Seus direitos</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<main class="band">
+  <div class="wrap">
+    <p>Esta política explica como o aplicativo <strong>HYLO</strong>, disponível para iOS e Android, trata as informações de quem o usa. Ela segue a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
+    <p>Responsável pelo app: Rafael Lima, diretor de operações.</p>
+
+    <h2 id="guardado">1. O que o app guarda</h2>
+    <p>Para funcionar, o HYLO guarda estas informações <strong>somente no armazenamento interno do seu aparelho</strong>:</p>
+    <ul>
+      <li><strong>Perfil:</strong> o nome ou apelido que você digitar, a idade, o avatar, o objetivo escolhido, a meta diária, o estilo de conteúdo (Divertido ou Sério) e a preferência de leitura em voz alta.</li>
+      <li><strong>Progresso:</strong> lições concluídas, XP, faixas e títulos, ofensiva de dias seguidos, gemas, vidas, baús, missões, conquistas e resultados dos testes de nível.</li>
+    </ul>
+    <div class="note">O HYLO não tem servidores nem banco de dados online. Nós não recebemos, não vemos e não temos como acessar essas informações.</div>
+
+    <h2 id="uso">2. Para que essas informações são usadas</h2>
+    <ul>
+      <li>Chamar você pelo nome e mostrar seu avatar.</li>
+      <li>Sugerir o ponto de partida e o estilo de conteúdo adequados à sua idade.</li>
+      <li>Salvar seu progresso, sua ofensiva e suas conquistas entre um uso e outro.</li>
+    </ul>
+    <p>Elas não são usadas para publicidade, criação de perfil comercial ou decisões automatizadas.</p>
+
+    <h2 id="compartilhamento">3. Compartilhamento</h2>
+    <p>Não compartilhamos, vendemos nem transferimos dados a ninguém. O app não contém anúncios, ferramentas de analytics nem SDKs de rastreamento de terceiros. O ranking exibido no app é simulado no próprio aparelho: ninguém vê seus dados.</p>
+    <p>Dois recursos do sistema operacional podem envolver seus dados, sob as políticas da Apple ou do Google:</p>
+    <ul>
+      <li><strong>Leitura em voz alta:</strong> quando ativada, o texto das lições é lido pelo mecanismo de voz do próprio aparelho.</li>
+      <li><strong>Backup do aparelho:</strong> se você usa backup do iCloud ou do Google, os dados do app podem ser incluídos nele, conforme as suas configurações.</li>
+    </ul>
+
+    <h2 id="permissoes">4. Permissões</h2>
+    <p>O HYLO não pede acesso a câmera, microfone, localização, contatos, fotos ou notificações. Ele usa apenas a vibração do aparelho para dar resposta tátil durante os exercícios.</p>
+
+    <h2 id="idade">5. Crianças e adolescentes</h2>
+    <p>O HYLO é para todas as idades. Como não há cadastro e nenhum dado sai do aparelho, o app não coleta dados pessoais de crianças ou adolescentes. Recomendamos que menores de 13 anos usem o app com o acompanhamento de um adulto responsável.</p>
+
+    <h2 id="direitos">6. Seus direitos e como apagar os dados</h2>
+    <p>Como os dados ficam só com você, você tem controle total sobre eles:</p>
+    <ul>
+      <li><strong>Corrigir:</strong> altere a meta diária, o estilo de conteúdo e a leitura em voz alta na aba Perfil. Para refazer nome, idade ou avatar, use “Recomeçar do zero” e preencha de novo.</li>
+      <li><strong>Apagar:</strong> toque em “Recomeçar do zero” na aba Perfil, ou desinstale o app. Os dados são removidos do aparelho.</li>
+    </ul>
+    <p>Se tiver qualquer dúvida sobre seus direitos previstos na LGPD, fale com a gente pelo contato abaixo.</p>
+
+    <h2>7. Segurança</h2>
+    <p>As informações ficam protegidas pelos mecanismos de segurança do seu sistema operacional, que isolam os dados de cada app. Mantenha seu aparelho com bloqueio de tela e sistema atualizado.</p>
+
+    <h2>8. Mudanças nesta política</h2>
+    <p>Se o HYLO ganhar recursos online no futuro, como contas ou ranking com outras pessoas, esta política será atualizada antes. Mudanças importantes serão avisadas dentro do app e, quando necessário, pediremos seu consentimento.</p>
+
+    <h2 id="contato">9. Contato</h2>
+    <p>Dúvidas ou solicitações sobre privacidade: <a href="mailto:crias.co@gmail.com">crias.co@gmail.com</a>.</p>
+
+    <footer>
+      <p class="muted">Última atualização: 8 de dezembro de 2026.</p>
+    </footer>
+  </div>
+</main>
+</body>
+</html>
